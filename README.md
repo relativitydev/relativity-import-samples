@@ -217,6 +217,7 @@ which may lead to errors during import process.
             .WithField(controlNumberColumnIndex, "Control Number")
             .WithExtractedTextInSeparateFiles(f => f
 		.WithEncoding("UTF-16")
+		.WithoutTranscript()
 		.WithFileSizeDefinedInColumn(fileSizeColumnIndex))))
         .WithFolders(f => f
             .WithRootFolderID(rootFolderId, r => r
@@ -1095,6 +1096,7 @@ List of samples:
  | Sample21_CancelStartedJob | [Sample21](https://github.com/relativitydev/relativity-import-samples/blob/main/Samples/DotNetClientConsole/SampleCollection/Sample21_CancelStartedJob.cs) | [Sample21](https://github.com/relativitydev/relativity-import-samples/blob/main/Samples/KeplerClientConsole/SamplesCollection/Sample21_CancelStartedJob.cs) | [Sample21_](https://github.com/relativitydev/relativity-import-samples/blob/main/Samples/RestSamples/SamplesCollection/sample21-cancel-started-job.ps1) | 
  | Sample22_ReadResponse | [Sample22](https://github.com/relativitydev/relativity-import-samples/blob/main/Samples/DotNetClientConsole/SampleCollection/Sample22_ReadResponse.cs) | [Sample22](https://github.com/relativitydev/relativity-import-samples/blob/main/Samples/KeplerClientConsole/SamplesCollection/Sample22_ReadResponse.cs) | [Sample22](https://github.com/relativitydev/relativity-import-samples/blob/main/Samples/RestSamples/SamplesCollection/sample22-read-response.ps1) | 
  | Sample23_GetDataSourceErrors | [Sample23](https://github.com/relativitydev/relativity-import-samples/blob/main/Samples/DotNetClientConsole/SampleCollection/Sample23_GetDataSourceErrors.cs) | [Sample23](https://github.com/relativitydev/relativity-import-samples/blob/main/Samples/KeplerClientConsole/SamplesCollection/Sample23_GetDataSourceErrors.cs) | [Sample23](https://github.com/relativitydev/relativity-import-samples/blob/main/Samples/RestSamples/SamplesCollection/sample23-get-data-source-errors.ps1) | 
+ | Sample27_ImportTranscripts | [Sample27](https://github.com/relativitydev/relativity-import-samples/blob/main/Samples/DotNetClientConsole/SampleCollection/Sample27_ImportTranscripts.cs) | [Sample27](https://github.com/relativitydev/relativity-import-samples/blob/main/Samples/KeplerClientConsole/SamplesCollection/Sample27_ImportTranscripts.cs) | [Sample27](https://github.com/relativitydev/relativity-import-samples/blob/main/Samples/RestSamples/SamplesCollection/sample27-import-transcripts.ps1) | 
 
 ## .NET Code Samples - How to
 
@@ -1217,6 +1219,7 @@ For the document workflow, set **FieldMapping.Encoding** to UTF-16. Similarly, f
 					.WithExtractedTextField(extractedTextPathColumnIndex, e => e
 						.WithExtractedTextInSeparateFiles(f => f
 							.WithEncoding("UTF-16")
+							.WithoutTranscript()
 							.WithFileSizeDefinedInColumn(fileSizeColumnIndex))))
 				.WithoutFolders();
 

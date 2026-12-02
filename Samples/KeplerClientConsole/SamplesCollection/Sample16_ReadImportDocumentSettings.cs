@@ -50,6 +50,7 @@ namespace Relativity.Import.Samples.DotNetFrameworkClient.SamplesCollection
 						10,
 						e => e.WithExtractedTextInSeparateFiles(
 								a => a.WithEncoding("UTF-8")
+									.WithoutTranscript()
 									.WithFileSizeDefinedInColumn(fileSizeColumnIndex))))
 				.WithoutFolders();
 

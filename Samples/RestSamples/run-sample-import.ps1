@@ -59,4 +59,6 @@ Describe "Sample import" {
     # . "$global:rootDir\SamplesCollection\sample22-read-response.ps1"
 
     # . "$global:rootDir\SamplesCollection\sample23-get-data-source-errors.ps1"
+
+    # . "$global:rootDir\SamplesCollection\sample27-import-transcripts.ps1"
 }
