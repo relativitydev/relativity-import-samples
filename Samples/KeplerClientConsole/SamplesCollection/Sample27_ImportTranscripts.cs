@@ -110,7 +110,7 @@ namespace Relativity.Import.Samples.DotNetFrameworkClient.SamplesCollection
 				// It may take some time for import job to be completed. Request data source details to monitor the current state.
 				var dataSourceState = await this.WaitImportDataSourceToBeCompleted(
 					funcAsync: () => importSourceController.GetDetailsAsync(workspaceId, importId, sourceId),
-					timeout: 10000);
+					timeout: 60000);
 
 				// Get current import progress for specific data source.
 				var importProgress = await importSourceController.GetProgressAsync(workspaceId, importId, sourceId);
