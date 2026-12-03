@@ -75,6 +75,8 @@ namespace Relativity.Import.Samples.DotNetClient
 					// await sampleCollection.Sample25_GetLocation_Job();
 
 					// await sampleCollection.Sample26_GetLocation_Workspace();
+
+					// await sampleCollection.Sample27_ImportTranscripts();
 				});
 
 			try
